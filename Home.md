@@ -10,6 +10,7 @@ Bienvenido a la documentación del **Sistema POS Moon**, un sistema de gestión 
 
 | Tema | Descripción |
 |------|-------------|
+| [Beneficios y funcionalidades del sistema](Beneficios-y-funcionalidades-del-sistema) | Qué pueden hacer los usuarios y en qué los beneficia el nuevo sistema (seguridad, roles, listas de precio, medios de pago, cobro, actualizaciones). |
 | [Inicio de sesión y perfiles](Inicio-de-sesion-y-perfiles) | Cómo ingresar al sistema, perfiles (Administrador / Vendedor) y qué puede hacer cada uno. |
 
 ### Configuración de la empresa
@@ -25,8 +26,9 @@ Bienvenido a la documentación del **Sistema POS Moon**, un sistema de gestión 
 | [Productos](Productos) | Alta, modificación y baja de productos, categorías, combos, impresión de precios e importación desde Excel. |
 | [Movimientos de productos](Movimientos-de-productos) | Generar movimiento, validar movimiento y ver movimientos validados. |
 | [Cajas](Cajas) | Administración de cajas y cierres de caja. |
-| [Ventas](Ventas) | Administración de ventas, presupuestos, crear venta (caja), productos vendidos e informes. |
-| [Crear venta – Paso a paso](Crear-venta-paso-a-paso) | Guía detallada del punto de venta: búsqueda, código de balanza, listas de precio y cobro. |
+| [Ventas](Ventas) | Administración de ventas, presupuestos, crear venta (caja), productos vendidos e informes. Cada clic explicado. |
+| [Crear venta – Paso a paso](Crear-venta-paso-a-paso) | Cada campo, cada botón y cada clic en el POS web (incluido el modal de cobro). |
+| [Sistema offline](Sistema-offline) | POS offline (escritorio): instalación, login, cada botón y cada clic, sincronización. |
 | [Clientes](Clientes) | Gestión de clientes y cuenta corriente. |
 | [Compras](Compras) | Administración de compras, crear compra e ingreso de mercadería. |
 | [Proveedores](Proveedores) | Gestión de proveedores y cuenta corriente. |
